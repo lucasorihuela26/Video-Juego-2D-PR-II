@@ -1,35 +1,121 @@
-# Full Throttle 2.0
 
-**Trabajo de examen final — Programación II | UCES**  
-**Autor:** Lucas Orihuela
+<div align="center">
 
-Videojuego arcade de carreras 2D desarrollado en C++17 con SFML 3 y Code::Blocks. El objetivo es conducir, esquivar tráfico y superar desafíos en cinco modalidades.
+# 🏎️ Full Throttle 2.0
 
-## Modalidades
+### Arcade Racing Game
 
-| Modo | Objetivo |
-|---|---|
-| Infinito | Sobrevivir y conseguir la mayor puntuación. |
-| Persecución policial | Escapar de la policía durante 5 km. |
-| Rival | Ganar una carrera de 5 km contra la IA. |
-| Combustible | Recorrer la mayor distancia administrando combustible y recogiendo bidones. |
-| Multijugador local | Competir entre dos jugadores en una carrera de 5 km con pantalla dividida. La salida es inmediata. |
+![C++](https://img.shields.io/badge/C++-17-00599C?style=for-the-badge&logo=cplusplus)
+![SFML](https://img.shields.io/badge/SFML-3-8CC445?style=for-the-badge)
+![Windows](https://img.shields.io/badge/Platform-Windows-0078D6?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-2.0-orange?style=for-the-badge)
 
-## Características
+**Velocidad, estrategia y supervivencia.**
 
-Cuatro vehículos seleccionables, tráfico dinámico, curvas, lluvia, estrechamientos, monedas, escudos, Nitro, bonificaciones por casi roces, minimapa, música, efectos sonoros y récords locales.
+</div>
 
-## Controles
+---
 
-| Acción | Individual | Multijugador J1 | Multijugador J2 |
-|---|---|---|---|
-| Acelerar | W / arriba | W | Arriba |
-| Frenar | S / abajo | S | Abajo |
-| Girar | A/D o flechas | A/D | Izquierda/derecha |
-| Nitro | Espacio | Shift izquierdo | Shift derecho |
+## 📖 Sobre el videojuego
 
-Enter: confirmar. P: pausa. R: reiniciar (al finalizar en individual; revancha en multijugador). M: menú. Esc: volver en pantallas auxiliares. G: selección de autos en multijugador. F6: activar/desactivar música; F7/F8: ajustar volumen.
+Full Throttle 2.0 es un videojuego arcade de carreras en 2D desarrollado en C++ con SFML.
 
-## Ejecutar sin Code::Blocks
+El objetivo es conducir, esquivar obstáculos y superar diferentes desafíos en una experiencia de conducción arcade.
 
-Descomprimir la distribución portable en una carpeta con permisos de escritura y abrir `Full Throttle 2.0.exe`. Mantener `assets` y las siete DLL junto al ejecutable. Destinado a Windows de 64 bits compatible con SFML y OpenGL. No requiere instalar Code::Blocks ni SFML por separado.
+---
+
+## 🎮 Modalidades de juego
+
+| Modalidad | Objetivo |
+| :--- | :--- |
+| 🏁 Infinito | Esquivar el tráfico y superar tu récord. |
+| 🚔 Persecución policial | Escapar de la policía. |
+| 🏎️ Rival | Competir contra la inteligencia artificial. |
+| ⛽ Combustible | Administrar el combustible y sobrevivir. |
+| 👥 Multijugador local | Competir contra otro jugador. |
+
+---
+
+## ✨ Características
+
+- Cuatro vehículos seleccionables.
+- Tráfico dinámico e inteligencia artificial.
+- Sistema de Nitro.
+- Curvas y estrechamientos de carretera.
+- Condiciones climáticas variables.
+- Monedas, escudos y bonificaciones.
+- Sistema de puntuaciones y récords.
+- Música y efectos sonoros.
+- Multijugador local con pantalla dividida.
+
+---
+
+## 🕹️ Controles
+
+| Acción | Jugador 1 | Jugador 2 (Multijugador) |
+| :--- | :---: | :---: |
+| Acelerar | W | ↑ |
+| Frenar | S | ↓ |
+| Izquierda | A | ← |
+| Derecha | D | → |
+| Nitro | Espacio / Shift izquierdo en multijugador | Shift derecho |
+
+En el modo individual también se pueden utilizar las flechas de dirección.
+
+| Tecla | Acción |
+| :---: | :--- |
+| Enter | Confirmar |
+| P | Pausar |
+| R | Reiniciar |
+| M | Volver al menú |
+| F6 | Activar o desactivar música |
+| F7 / F8 | Ajustar volumen |
+
+---
+
+## 📥 Instalación
+
+El videojuego cuenta con una versión portable para Windows.
+
+1. Descargar el archivo ZIP.
+2. Descomprimir su contenido.
+3. Abrir la carpeta Full Throttle.
+4. Ejecutar el archivo del videojuego.
+5. ¡Comenzar a jugar!
+
+No es necesario instalar Code::Blocks ni SFML.
+
+**Importante:** mantener las bibliotecas DLL y la carpeta `assets` junto al ejecutable.
+
+---
+
+## 🛠️ Tecnologías utilizadas
+
+- C++17
+- SFML
+- Code::Blocks
+- Programación orientada a objetos
+- Arquitectura MVC
+- Pruebas unitarias con TAU
+
+---
+
+## 👨‍💻 Autor
+
+**Lucas Orihuela**
+
+Proyecto desarrollado para la materia Programación II — UCES.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Lucas%20Orihuela-181717?style=for-the-badge&logo=github)](https://github.com/lucasorihuela26)
+
+---
+
+<div align="center">
+
+### 🏁 Full Throttle 2.0
+
+© 2026 Lucas Orihuela
+
+⭐ Si te gustó el videojuego, dejá una estrella en el repositorio.
+
+</div>
